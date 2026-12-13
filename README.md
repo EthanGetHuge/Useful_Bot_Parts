@@ -35,3 +35,5 @@ Rotojoints: Strike 3 Pose 5 Health 3 295 DNA
 Knee-matics: Speed 5 Dance 3 Jump 4 Sprint 4 Health 3 310 DNA
 
 Autoducts: Speed 5 Dance 5 Jump 3 Sprint 3 Health 3 295 DNA
+
+https://youtu.be/wFq4TK5qtUQ
